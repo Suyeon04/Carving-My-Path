@@ -21,7 +21,12 @@
         { key: "changes", path: "changes-made/", label: "Changes Made" },
         { key: "review", path: "movie-review/", label: "Movie Review" },
         { key: "ad", path: "advertisement/", label: "Advertisement" },
-        { key: "complaint", path: "complaint-letter/", label: "Complaint Letter" },
+        {
+          key: "complaint",
+          path: "complaint-letter/",
+          label: "Complaint Letter",
+        },
+        { key: "culture", path: "culture/", label: "Culture" },
       ];
       const links = routes
         .map((route, i) => {
@@ -71,10 +76,12 @@
       };
       btn.addEventListener("click", open);
       closeBtn.addEventListener("click", () => close());
-      this.querySelector("#drawerBackdrop").addEventListener("click", () => close());
-      drawer.querySelectorAll("a").forEach((a) =>
-        a.addEventListener("click", () => close(false)),
+      this.querySelector("#drawerBackdrop").addEventListener("click", () =>
+        close(),
       );
+      drawer
+        .querySelectorAll("a")
+        .forEach((a) => a.addEventListener("click", () => close(false)));
       document.addEventListener("keydown", (e) => {
         if (e.key === "Escape") close();
       });

@@ -1,0 +1,194 @@
+/* Culture Blog page */
+body[data-page="culture-blog"] #culture-blog-header {
+  padding-top: 140px;
+  padding-bottom: 80px; /* 본문과 연결되도록 하단 여백 축소 */
+}
+
+.cbIntro {
+  max-width: 760px;
+  margin: 0;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 18px;
+}
+
+/* 본문 섹션: 네이비 배경에서 흰 배경으로 자연스럽게 넘어가는 부분 */
+#culture-blog-content {
+  padding-top: 0;
+  margin-top: -40px; /* 네이비 영역에 박스가 살짝 걸치게 (세련된 디자인) */
+  position: relative;
+  z-index: 10;
+}
+
+.blog-post {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 64px 72px;
+  background: #fffdf8;
+  color: #1f2a3a;
+  border-radius: 6px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.15);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* 1. 기사 메타 정보 (작성자 & 날짜) */
+.blog-post__meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(21, 34, 56, 0.1);
+}
+
+.author-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.author-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--gold, #c4a574);
+}
+
+.author-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.author-name {
+  font-weight: 600;
+  color: var(--navy, #152238);
+  font-size: 16px;
+}
+
+.author-major {
+  font-size: 13px;
+  color: #666;
+}
+
+.post-data {
+  text-align: right;
+  font-size: 13px;
+  color: #888;
+  display: flex;
+  flex-direction: column;
+}
+
+.post-data time {
+  font-weight: 500;
+  color: var(--navy, #152238);
+}
+
+/* 2. 메인 시각 자료 */
+.blog-post__image {
+  margin: 0 0 48px 0;
+  text-align: center;
+}
+
+.blog-post__image img {
+  width: 100%;
+  border-radius: 4px;
+  box-shadow: 0 8px 24px rgba(21, 34, 56, 0.08);
+}
+
+.blog-post__image figcaption {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #777;
+  font-style: italic;
+  font-family: "Cormorant Garamond", serif;
+}
+
+/* 3. 본문 디테일 요소들 */
+.blog-post__body p {
+  margin: 0 0 24px;
+}
+
+/* 문단 첫 글자 크고 멋지게 (Dropcap) */
+.dropcap {
+  float: left;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 64px;
+  line-height: 52px;
+  padding-top: 6px;
+  padding-right: 12px;
+  color: var(--gold, #c4a574);
+  font-weight: 600;
+}
+
+/* 강조 인용구 (Pullquote) */
+.pullquote {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 26px;
+  font-style: italic;
+  font-weight: 500;
+  color: var(--navy, #152238);
+  line-height: 1.4;
+  margin: 40px 0;
+  padding: 24px 0 24px 32px;
+  border-left: 4px solid var(--gold, #c4a574);
+  background: linear-gradient(to right, rgba(196, 165, 116, 0.1), transparent);
+}
+
+/* 4. 태그 꼬리표 */
+.blog-post__tags {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px dashed rgba(21, 34, 56, 0.2);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.blog-post__tags span {
+  background: rgba(21, 34, 56, 0.05);
+  color: var(--navy, #152238);
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* 모바일 화면 대응 */
+@media (max-width: 768px) {
+  .blog-post {
+    padding: 40px 24px;
+  }
+  .blog-post__meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .post-data {
+    text-align: left;
+    flex-direction: row;
+    gap: 12px;
+  }
+}
+
+/* Reflection */
+.cultureReflection {
+  margin: 0 auto;
+  padding: 40px 44px;
+  background: var(--cream);
+  border-left: 5px solid #111;
+  border-radius: 0 4px 4px 0;
+  box-shadow: 0 12px 28px rgba(21, 34, 56, 0.09);
+}
+.cultureReflection h2 {
+  margin: 0 0 16px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 36px;
+  font-style: italic;
+  color: var(--navy);
+}
+.cultureReflection > p:not(.mastCard__label) {
+  margin: 0;
+  line-height: 1.8;
+}

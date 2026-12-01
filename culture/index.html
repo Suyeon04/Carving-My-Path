@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>
+      // /culture-blog -> /culture-blog/ 로 보정 (CSS·JS 경로 깨짐 방지)
+      if (
+        location.protocol !== "file:" &&
+        !/\/$/.test(location.pathname) &&
+        !/\.html$/.test(location.pathname)
+      ) {
+        location.replace(
+          location.pathname + "/" + location.search + location.hash,
+        );
+      }
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Culture Blog — Carving My Path</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/common.css" />
+    <!-- 이 페이지 전용 CSS -->
+    <link rel="stylesheet" href="culture.css" />
+  </head>
+  <body data-page="culture-blog">
+    <a class="skip-link" href="#page-content">Skip to content</a>
+
+    <site-header></site-header>
+
+    <main id="page-content">
+      <!-- 상단 네이비 헤더: 타이틀과 간략 소개 -->
+      <section class="section section--navy" id="culture-blog-header">
+        <div class="container">
+          <p class="chapterLabel">
+            Media English Assignment · Culture Blog Post
+          </p>
+          <h1 class="section__title">"Pali-Pali": The Speed of Korea</h1>
+          <p class="cbIntro">
+            An exploration of South Korea's unique cultural impatience, and how
+            the demand for speed revolutionized the everyday logistics and
+            business ecosystem.
+          </p>
+        </div>
+      </section>
+
+      <!-- 본문 섹션: 기사(Editorial) 스타일 레이아웃 -->
+      <section class="section" id="culture-blog-content">
+        <div class="container">
+          <article class="blog-post" aria-label="Blog Post content">
+            <!-- 기사 메타 정보 (작성자, 날짜, 읽는 시간) -->
+            <header class="blog-post__meta">
+              <div class="author-info">
+                <div class="author-details">
+                  <span class="author-name">By Layla (Suyeon Park)</span>
+                  <span class="author-major"
+                    >Entrepreneurship, Sookmyung Women's Univ.</span
+                  >
+                </div>
+              </div>
+              <div class="post-data">
+                <time datetime="2026-11-25">November 25, 2026</time>
+                <span class="read-time">· 3 min read</span>
+              </div>
+            </header>
+
+            <!-- 메인 시각 자료 -->
+            <figure class="blog-post__image">
+              <img
+                src="../assets/img/delivery.jpg"
+                alt="Korean Delivery Culture on the street"
+              />
+              <figcaption>
+                The extreme delivery ecosystem operates relentlessly, day and
+                night.
+              </figcaption>
+            </figure>
+
+            <!-- 본문 시작 -->
+            <div class="blog-post__body">
+              <p>
+                <!-- Dropcap (첫 글자 강조) 적용 -->
+                <span class="dropcap">I</span>f there is one phrase that defines
+                the rhythm of South Korea, it is "Pali-Pali" (빨리빨리), which
+                translates to "hurry, hurry" or "quick, quick." For many expats
+                and travelers visiting Seoul, this cultural mindset is the first
+                major culture shock they experience. It is not just about people
+                walking fast or rushing to catch a subway; "Pali-Pali" is a
+                deeply embedded social infrastructure that dictates how
+                businesses operate and how people consume.
+              </p>
+
+              <!-- 강조 인용구 (Blockquote) -->
+              <blockquote class="pullquote">
+                "In Korea, you can order a hot meal while sitting in the middle
+                of a massive park, and a rider will find your exact picnic mat
+                within 20 minutes."
+              </blockquote>
+
+              <p>
+                The most fascinating manifestation of this culture is Korea's
+                extreme delivery ecosystem. Beyond food, the "dawn delivery"
+                system has revolutionized daily logistics. If you order
+                groceries or drop off your laundry outside your door at 11:00
+                PM, it will be cleaned, packed, and waiting for you by 6:00 AM
+                the next day. It is a level of convenience that feels almost
+                like magic to outsiders.
+              </p>
+
+              <p>
+                From a business and entrepreneurial perspective, this cultural
+                impatience is a powerful engine for innovation. Because Korean
+                consumers have zero tolerance for waiting, companies are forced
+                to constantly optimize their operations and embrace new
+                technologies. While it can sometimes create a highly stressful
+                environment, there is no denying that the "Pali-Pali" culture is
+                the secret catalyst that transformed South Korea into a global
+                IT and logistics powerhouse.
+              </p>
+            </div>
+
+            <!-- 태그 (디테일 요소) -->
+            <footer class="blog-post__tags">
+              <span>#CultureShock</span>
+              <span>#SouthKorea</span>
+              <span>#Entrepreneurship</span>
+              <span>#BusinessInnovation</span>
+            </footer>
+          </article>
+        </div>
+      </section>
+      <section class="section" id="culture-reflection">
+        <div class="container">
+          <blockquote class="cultureReflection">
+            <p class="cultureReflection__label">My Thoughts</p>
+            <h2>Reflection</h2>
+            <p>
+              Writing this post allowed me to view my own culture through an
+              objective lens. Growing up in Korea, I took overnight deliveries
+              and lightning-fast services for granted. I never realized that our
+              everyday convenience could be a profound "culture shock" to
+              someone from another country. Analyzing this phenomenon as an
+              entrepreneurship student helped me appreciate that culture is not
+              just about traditions or food—it is the very foundation that
+              shapes a nation's business models and technological advancements.
+            </p>
+          </blockquote>
+        </div>
+      </section>
+
+      <!-- 공통 코멘트 컴포넌트 -->
+      <site-comments page="Culture Blog Post"></site-comments>
+    </main>
+
+    <site-footer></site-footer>
+    <script src="../components/header.js" defer></script>
+    <script src="../components/footer.js" defer></script>
+    <script src="../components/comments-data.js" defer></script>
+    <script src="../components/comments.js" defer></script>
+    <script src="../js/script.js" defer></script>
+  </body>
+</html>
