@@ -27,6 +27,7 @@
           label: "Complaint Letter",
         },
         { key: "culture", path: "culture/", label: "Culture" },
+        { key: "image", path: "image-of-me/", label: "Image of Me" },
       ];
       const links = routes
         .map((route, i) => {
