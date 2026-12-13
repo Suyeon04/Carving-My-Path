@@ -2,6 +2,16 @@ const header = document.getElementById("header");
 const hero = document.getElementById("main");
 const heroVideo = document.getElementById("heroVideo");
 const yearEl = document.getElementById("year");
+const portraitImg = document.getElementById("portrait-img");
+
+if (portraitImg) {
+  portraitImg.addEventListener("error", () => {
+    portraitImg.hidden = true;
+    if (portraitImg.nextElementSibling) {
+      portraitImg.nextElementSibling.hidden = false;
+    }
+  });
+}
 if (yearEl) {
   yearEl.textContent = String(new Date().getFullYear());
 }
@@ -78,7 +88,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   targets.forEach((el) => {
     // 이미 처리된 요소 안쪽이면 건너뛰기 (중복 방지)
-    if (el.closest("[data-sentences]") || el.querySelector("[data-sentences]")) return;
+    if (el.closest("[data-sentences]") || el.querySelector("[data-sentences]"))
+      return;
     el.dataset.sentences = "";
 
     const texts = [""];
@@ -128,7 +139,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     Array.from(el.childNodes).forEach(walk);
 
-    const parts = (id) => el.querySelectorAll(`.hover-sentence[data-sid="${id}"]`);
+    const parts = (id) =>
+      el.querySelectorAll(`.hover-sentence[data-sid="${id}"]`);
 
     el.addEventListener("mouseover", (e) => {
       const span = e.target.closest(".hover-sentence");
@@ -138,8 +150,12 @@ document.addEventListener("DOMContentLoaded", () => {
     el.addEventListener("mouseout", (e) => {
       const span = e.target.closest(".hover-sentence");
       if (!span) return;
-      const next = e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest(".hover-sentence");
-      if (next && next.dataset.sid === span.dataset.sid && el.contains(next)) return;
+      const next =
+        e.relatedTarget &&
+        e.relatedTarget.closest &&
+        e.relatedTarget.closest(".hover-sentence");
+      if (next && next.dataset.sid === span.dataset.sid && el.contains(next))
+        return;
       parts(span.dataset.sid).forEach((p) => p.classList.remove("is-active"));
     });
     el.addEventListener("click", (e) => {
@@ -155,4 +171,3 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
-

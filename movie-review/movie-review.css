@@ -103,3 +103,60 @@ body[data-page="review"] #movie-review {
     padding: 28px 22px;
   }
 }
+
+.reviewReflection > p {
+  margin: 0 0 14px;
+  line-height: 1.8;
+}
+.glance {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 36px 44px;
+  background: #152238;
+  color: #fff;
+  border-top: 4px solid #c8a96a;
+  border-radius: 4px;
+  box-shadow: 0 12px 28px rgba(21, 34, 56, 0.15);
+}
+.glance__label {
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #dec794;
+}
+.glance h2 {
+  margin: 0 0 22px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 34px;
+  font-style: italic;
+  color: #fff;
+}
+.glance__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.glance__grid > div {
+  padding: 16px 18px;
+  border-left: 2px solid #c8a96a;
+  background: rgba(255, 255, 255, 0.06);
+}
+.glance__grid span {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #dec794;
+}
+.glance__grid strong {
+  font-weight: 500;
+  line-height: 1.5;
+}
+@media (max-width: 860px) {
+  .glance { padding: 26px 20px; }
+  .glance__grid { grid-template-columns: 1fr; }
+}
+.reviewReflection > p:last-child { margin: 0; }

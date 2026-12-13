@@ -32,4 +32,34 @@ window.COMMENTS = {
       text: "I was really impressed by the feature that connects to a translator when I click on a word. I think it is one of the best ways to make the website more user-friendly.",
     },
   ],
+  "Complaint Letter": [
+    {
+      name: "tastanbekzhansaya32@gmail.com",
+      text: "I really like your letter and its understandable and clear",
+    },
+    {
+      name: "bekpolatovazhansaya@gmail.com",
+      text: "I am so sorry to read about this",
+    },
+  ],
+  Culture: [
+    {
+      name: "Eunji Lee",
+      text: "I love the way how you organized! Interesting :)",
+    },
+    {
+      name: "Chae young Kim",
+      text: "I like your overall design and content! As a Korean, I'm also familiar with pali pali culture. But, unlike the other posts, this one doesn't have dictionary function. I thought it is really great so I want you to add it.",
+    },
+    {
+      name: "Eunji Lee",
+      text: "I feel that the phrase 'Korean consumers have zero tolerance for waiting' might come across as a bit culturally insensitive, as it oversimplifies Korean culture.",
+    },
+  ],
+  "Image of Me": [
+    {
+      name: "Eunji Lee",
+      text: "I really like your way of trying again and again! I want to hear more about your description of each parts of pictures in more detail!",
+    },
+  ],
 };

@@ -18,7 +18,11 @@
         { key: "resume", path: "resume/", label: "Resume &amp; Cover Letter" },
         { key: "movie", path: "movie-plot/", label: "Movie Plot" },
         { key: "article", path: "article/", label: "Article" },
-        { key: "changes", path: "changes-made/", label: "Changes Made" },
+        {
+          key: "changes",
+          path: "changes-made-middle/",
+          label: "Changes Made (Middle)",
+        },
         { key: "review", path: "movie-review/", label: "Movie Review" },
         { key: "ad", path: "advertisement/", label: "Advertisement" },
         {
@@ -28,6 +32,11 @@
         },
         { key: "culture", path: "culture/", label: "Culture" },
         { key: "image", path: "image-of-me/", label: "Image of Me" },
+        {
+          key: "changes-final",
+          path: "changes-made-final/",
+          label: "Changes Made (Final)",
+        },
       ];
       const links = routes
         .map((route, i) => {

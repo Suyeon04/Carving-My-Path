@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>
+      // /changes-made-final -> /changes-made-final/ 로 보정 (CSS·JS 경로 깨짐 방지)
+      if (
+        location.protocol !== "file:" &&
+        !/\/$|\.html$/.test(location.pathname)
+      ) {
+        location.replace(
+          location.pathname + "/" + location.search + location.hash,
+        );
+      }
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Changes Made (Final) — Carving My Path</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/common.css" />
+    <link rel="stylesheet" href="changes-made-final.css" />
+  </head>
+  <body data-page="changes-final">
+    <a class="skip-link" href="#page-content">Skip to content</a>
+    <site-header></site-header>
+    <main id="page-content">
+      <section class="section section--navy" id="changes-intro">
+        <div class="container">
+          <p class="chapterLabel">Final Term Project</p>
+          <h1 class="section__title">Changes Made (Final)</h1>
+          <p class="section__lead">
+            Five improvements I made for the final term, based on my classmates’
+            and professor’s feedback and my own review. Each change includes the
+            comment, a description, and a before-and-after comparison. The
+            changes made for the mid-term are on the
+            <a href="../changes-made/">Changes Made</a> page.
+          </p>
+          <ol class="changeToc">
+            <li>
+              <a href="#change-01"
+                ><span>01</span>Adding a dictionary function<em
+                  >Culture Blog</em
+                ></a
+              >
+            </li>
+            <li>
+              <a href="#change-02"
+                ><span>02</span>Using more culturally sensitive language<em
+                  >Culture Blog</em
+                ></a
+              >
+            </li>
+            <li>
+              <a href="#change-03"
+                ><span>03</span>Explaining the meaning and origin of
+                “Pali-Pali”<em>Culture Blog</em></a
+              >
+            </li>
+            <li>
+              <a href="#change-04"
+                ><span>04</span>Describing each part of the picture in more
+                detail<em>Image of Me</em></a
+              >
+            </li>
+            <li>
+              <a href="#change-05"
+                ><span>05</span>A quick summary and a deeper reflection<em
+                  >Movie Review</em
+                ></a
+              >
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="changes-list">
+        <div class="container changeList">
+          <article class="changeCard" id="change-01">
+            <header class="changeCard__head">
+              <span class="changeCard__num">01</span>
+              <div>
+                <a class="changeCard__page" href="../culture/"
+                  >Culture Blog ↗</a
+                >
+                <h2>Adding a dictionary function</h2>
+              </div>
+            </header>
+            <div class="changeCard__body">
+              <blockquote class="changeCard__feedback">
+                <p>
+                  “…unlike the other posts, this one doesn't have dictionary
+                  function. I thought it is really great so I want you to add
+                  it.”
+                </p>
+                <cite>— Chae Young Kim, classmate</cite>
+              </blockquote>
+              <div class="changeCard__text">
+                <p>
+                  The other posts in my portfolio let readers look up difficult
+                  words, but the Culture Blog did not. I added a click-to-open
+                  dictionary: 14 key words such as “Pali-Pali”, “logistics”,
+                  “catalyst” and “infrastructure” are now underlined with a
+                  dotted gold line.
+                </p>
+                <p>
+                  When a reader taps a word, a small card shows the Korean
+                  translation and a simple English definition. It closes with a
+                  click elsewhere or the Esc key, and a short hint above the
+                  article explains how to use it.
+                </p>
+              </div>
+            </div>
+            <div class="beforeAfter">
+              <figure class="baBox baBox--before">
+                <span class="tag tag--before">Before</span>
+                <a
+                  href="../assets/img/changes_final/culture-before-1.png"
+                  target="_blank"
+                  rel="noopener"
+                  ><img
+                    src="../assets/img/changes_final/culture-before-1.png"
+                    alt="Culture Blog — before"
+                    loading="lazy"
+                /></a>
+              </figure>
+              <figure class="baBox baBox--after">
+                <span class="tag tag--after">After</span>
+                <a
+                  href="../assets/img/changes_final/culture-after-1.png"
+                  target="_blank"
+                  rel="noopener"
+                  ><img
+                    src="../assets/img/changes_final/culture-after-1.png"
+                    alt="Culture Blog — after"
+                    loading="lazy"
+                /></a>
+              </figure>
+            </div>
+          </article>
+          <article class="changeCard" id="change-02">
+            <header class="changeCard__head">
+              <span class="changeCard__num">02</span>
+              <div>
+                <a class="changeCard__page" href="../culture/"
+                  >Culture Blog ↗</a
+                >
+                <h2>Using more culturally sensitive language</h2>
+              </div>
+            </header>
+            <div class="changeCard__body">
+              <blockquote class="changeCard__feedback">
+                <p>
+                  “I feel that the phrase ‘Korean consumers have zero tolerance
+                  for waiting’ might come across as a bit culturally
+                  insensitive, as it oversimplifies Korean culture.”
+                </p>
+                <cite>— Eunji Lee, classmate</cite>
+              </blockquote>
+              <div class="changeCard__text">
+                <p>
+                  I agree that this sentence described all Korean people with
+                  one extreme statement. I rewrote it as “many Korean consumers
+                  have come to expect fast and reliable service, and …
+                  competition is intense.”
+                </p>
+                <p>
+                  I also changed “cultural impatience” (in the header and the
+                  conclusion) to “cultural emphasis on speed”, and added a
+                  sentence showing that Korea also values patience and rest,
+                  such as slow family meals and temple stays. The post now
+                  mentions the stress felt by workers such as delivery riders,
+                  so it is balanced.
+                </p>
+              </div>
+            </div>
+            <div class="beforeAfter">
+              <figure class="baBox baBox--before">
+                <span class="tag tag--before">Before</span>
+                <a
+                  href="../assets/img/changes_final/culture-before-2.png"
+                  target="_blank"
+                  rel="noopener"
+                  ><img
+                    src="../assets/img/changes_final/culture-before-2.png"
+                    alt="Culture Blog — before"
+                    loading="lazy"
+                /></a>
+              </figure>
+              <figure class="baBox baBox--after">
+                <span class="tag tag--after">After</span>
+                <a
+                  href="../assets/img/changes_final/culture-after-2.png"
+                  target="_blank"
+                  rel="noopener"
+                  ><img
+                    src="../assets/img/changes_final/culture-after-2.png"
+                    alt="Culture Blog — after"
+                    loading="lazy"
+                /></a>
+              </figure>
+            </div>
+          </article>
+          <article class="changeCard" id="change-03">
+            <header class="changeCard__head">
+              <span class="changeCard__num">03</span>
+              <div>
+                <a class="changeCard__page" href="../culture/"
+                  >Culture Blog ↗</a
+                >
+                <h2>Explaining the meaning and origin of “Pali-Pali”</h2>
+              </div>
+            </header>
+            <div class="changeCard__body">
+              <blockquote class="changeCard__feedback">
+                <p>
+                  “Interesting! To improve on it further, add more content to
+                  explain what is the meaning and/or origin of this aspect of
+                  Korean culture.”
+                </p>
+                <cite
+                  >— Professor (a similar comment was also given in class)</cite
+                >
+              </blockquote>
+              <div class="changeCard__text">
+                <p>
+                  My post described what Pali-Pali looks like today, but not
+                  where it came from. I added a new “Meaning & Origin” box right
+                  after the introduction.
+                </p>
+                <p>
+                  It explains that “빨리” means “quickly”, links the habit to
+                  Korea’s rebuilding after the Korean War and the rapid
+                  industrialization from the 1960s (the “Miracle on the Han
+                  River”), and ends with how the value is questioned today
+                  through “slow life” and “healing” trends.
+                </p>
+              </div>
+            </div>
+            <div class="beforeAfter">
+              <figure class="baBox baBox--before">
+                <span class="tag tag--before">Before</span>
+                <a
+                  href="../assets/img/changes_final/culture-before-3.png"
+                  target="_blank"
+                  rel="noopener"
+                  ><img
+                    src="../assets/img/changes_final/culture-before-3.png"
+                    alt="Culture Blog — before"
+                    loading="lazy"
+                /></a>
+              </figure>
+              <figure class="baBox baBox--after">
+                <span class="tag tag--after">After</span>
+                <a
+                  href="../assets/img/changes_final/culture-after-3.png"
+                  target="_blank"
+                  rel="noopener"
+                  ><img
+                    src="../assets/img/changes_final/culture-after-3.png"
+                    alt="Culture Blog — after"
+                    loading="lazy"
+                /></a>
+              </figure>
+            </div>
+          </article>
+          <article class="changeCard" id="change-04">
+            <header class="changeCard__head">
+              <span class="changeCard__num">04</span>
+              <div>
+                <a class="changeCard__page" href="../image-of-me/"
+                  >Image of Me ↗</a
+                >
+                <h2>Describing each part of the picture in more detail</h2>
+              </div>
+            </header>
+            <div class="changeCard__body">
+              <blockquote class="changeCard__feedback">
+                <p>
+                  “I really like your way of trying again and again! I want to
+                  hear more about your description of each parts of pictures in
+                  more detail!”
+                </p>
+                <cite>— Eunji Lee, classmate</cite>
+              </blockquote>
+              <div class="changeCard__text">
+                <p>
+                  My explanation was one long paragraph about all four scenes. I
+                  added a “Scene by scene” section with four cards: Create,
+                  Explore, Cheer and Connect.
+                </p>
+                <p>
+                  Each card gives three parts: what you see, what it means, and
+                  what I value (for example, patience and curiosity for the
+                  coding scene, and trying again without giving up for the
+                  skiing scene). This makes it easier to connect each part of
+                  the image with my own story.
+                </p>
+              </div>
+            </div>
+            <div class="beforeAfter">
+              <figure class="baBox baBox--before">
+                <span class="tag tag--before">Before</span>
+                <a
+                  href="../assets/img/changes_final/image-of-me-before.png"
+                  target="_blank"
+                  rel="noopener"
+                  ><img
+                    src="../assets/img/changes_final/image-of-me-before.png"
+                    alt="Image of Me — before"
+                    loading="lazy"
+                /></a>
+              </figure>
+              <figure class="baBox baBox--after">
+                <span class="tag tag--after">After</span>
+                <a
+                  href="../assets/img/changes_final/image-of-me-after.png"
+                  target="_blank"
+                  rel="noopener"
+                  ><img
+                    src="../assets/img/changes_final/image-of-me-after.png"
+                    alt="Image of Me — after"
+                    loading="lazy"
+                /></a>
+              </figure>
+            </div>
+          </article>
+          <article class="changeCard" id="change-05">
+            <header class="changeCard__head">
+              <span class="changeCard__num">05</span>
+              <div>
+                <a class="changeCard__page" href="../movie-review/"
+                  >Movie Review ↗</a
+                >
+                <h2>A quick summary and a deeper reflection</h2>
+              </div>
+            </header>
+            <div class="changeCard__body">
+              <blockquote
+                class="changeCard__feedback changeCard__feedback--self"
+              >
+                <p>
+                  “I reviewed this page myself because it had no new feedback.
+                  Readers had to open the PDF to learn my opinion, and the
+                  reflection was only three sentences.”
+                </p>
+                <cite>— My own review (no classmate comment)</cite>
+              </blockquote>
+              <div class="changeCard__text">
+                <p>
+                  I added a “Review at a glance” card under the PDF with my
+                  rating (4.5/5), what I loved, my one complaint, and my
+                  verdict, so readers can understand my opinion in a few
+                  seconds.
+                </p>
+                <p>
+                  I also expanded the Reflection. It now explains why giving
+                  reasons was the hardest part, what I learned from comparing
+                  the film with Homer’s poem and Nolan’s other movies, and what
+                  I want to improve next time.
+                </p>
+              </div>
+            </div>
+            <div class="beforeAfter">
+              <figure class="baBox baBox--before">
+                <span class="tag tag--before">Before</span>
+                <a
+                  href="../assets/img/changes_final/culture-before.png"
+                  target="_blank"
+                  rel="noopener"
+                  ><img
+                    src="../assets/img/changes_final/culture-before.png"
+                    alt="Culture Blog — before"
+                    loading="lazy"
+                /></a>
+              </figure>
+              <figure class="baBox baBox--after">
+                <span class="tag tag--after">After</span>
+                <a
+                  href="../assets/img/changes_final/culture-after.png"
+                  target="_blank"
+                  rel="noopener"
+                  ><img
+                    src="../assets/img/changes_final/culture-after.png"
+                    alt="Culture Blog — after"
+                    loading="lazy"
+                /></a>
+              </figure>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <site-footer></site-footer>
+    <script src="../components/header.js" defer></script>
+    <script src="../components/footer.js" defer></script>
+    <script src="../js/script.js" defer></script>
+  </body>
+</html>
