@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>
+      // /conclusion -> /conclusion/ 로 보정 (CSS·JS 경로 깨짐 방지)
+      if (
+        location.protocol !== "file:" &&
+        !/\/$|\.html$/.test(location.pathname)
+      ) {
+        location.replace(
+          location.pathname + "/" + location.search + location.hash,
+        );
+      }
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conclusion — Carving My Path</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/common.css" />
+    <link rel="stylesheet" href="conclusion.css" />
+  </head>
+  <body data-page="conclusion">
+    <a class="skip-link" href="#page-content">Skip to content</a>
+    <site-header></site-header>
+    <main id="page-content" class="conclusion">
+      <header class="conclusion__hero">
+        <div class="conclusion__wrap">
+          <p class="conclusion__label">
+            Final Term Project · English Through Multimedia
+          </p>
+          <h1>Conclusion</h1>
+        </div>
+      </header>
+      <div class="conclusion__wrap conclusion__content">
+        <article class="conclusion__paper" aria-label="Course reflection">
+          <p>
+            Hello, I am Suyeon Park (Layla) from the English Through Multimedia
+            (001) class. I sincerely thank you and my classmates for patiently
+            waiting for me and guiding me so I could keep communicating in
+            English, even when I felt hesitant. Combining English with coding—a
+            skill I am familiar with—to build my own webpages made this course
+            especially rewarding. I especially remember working with my
+            teammates on projects like the Movie Plot and Advertisement; I am
+            deeply grateful to them for teaming up with me despite my limited
+            English, and I hope we stay connected beyond this class.
+          </p>
+          <p>
+            Rather than creating a page just for a grade, I put extra care into
+            adding practical features like a Papago translation link and
+            refining small details for visitors. I truly hope you and my
+            classmates notice these thoughtful touches while exploring my site.
+            Thank you again for a meaningful semester that gave me new
+            confidence to connect and express myself in English.
+          </p>
+        </article>
+      </div>
+    </main>
+    <site-footer></site-footer>
+    <script src="../components/header.js" defer></script>
+    <script src="../components/footer.js" defer></script>
+    <script src="../components/comments-data.js" defer></script>
+    <script src="../components/comments.js" defer></script>
+    <script src="../js/script.js" defer></script>
+  </body>
+</html>
